@@ -1,0 +1,12 @@
+{
+  "name": "gws-cli",
+  "version": "1.0.0",
+  "description": "Google Workspace CLI (gws) — auth setup, service discovery, and command reference for interacting with Google Workspace APIs",
+  "author": {
+    "name": "clawdius"
+  },
+  "repository": "https://github.com/googleworkspace/cli",
+  "license": "MIT",
+  "keywords": ["google-workspace", "gmail", "drive", "sheets", "calendar", "gws", "cli"],
+  "skills": "./skills/"
+}
